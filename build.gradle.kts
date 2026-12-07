@@ -8,3 +8,12 @@ plugins {
     alias(libs.plugins.ktlint)
     alias(libs.plugins.kotlin.serializable) apply false
 }
+
+subprojects {
+    configurations.all {
+        resolutionStrategy {
+            force("org.jetbrains.kotlinx:kotlinx-metadata-jvm:${libs.versions.kotlin.get()}")
+            force("org.jetbrains.kotlin:kotlin-metadata-jvm:${libs.versions.kotlin.get()}")
+        }
+    }
+}

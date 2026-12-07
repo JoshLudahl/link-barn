@@ -1,10 +1,10 @@
 [versions]
 activityCompose = "1.13.0"
-androidApplication = "9.5.2"
-androidKotlin = "2.4.21"
+androidApplication = "9.5.3"
+kotlin = "2.5.0"
 androidxTestCore = "1.7.0"
 appUpdateKtx = "2.1.0"
-composeBom = "2026.11.01"
+composeBom = "2026.12.00"
 coreKtx = "1.19.1"
 coroutinesPlayServices = "1.11.0"
 coroutinesTest = "1.11.0"
@@ -15,24 +15,24 @@ googleMaterial = "1.14.0"
 gsonVersion = "2.15.0"
 hiltLifecycleViewmodelCompose = "1.4.0"
 hiltNavigationCompose = "1.4.0"
-hiltVersion = "2.60.1"
+hiltVersion = "2.61"
 junit = "4.13.2"
 junitVersion = "1.3.0"
-kspVersion = "2.3.12"
+kspVersion = "2.3.14"
 kotlinxCoroutinesCore = "1.11.0"
 ktlint = "14.2.0"
 lifecycleRuntimeKtx = "2.11.1"
 material = "1.5.0"
 materialIconsCore = "1.7.8"
 materialIconsExtended = "1.7.8"
-mockitoAndroid = "5.24.0"
-mockitoCore = "5.24.0"
+mockitoAndroid = "5.25.0"
+mockitoCore = "5.25.0"
 mockitoKotlin = "6.4.0"
 navigationCompose = "2.10.2"
 playReviewKtx = "2.0.2"
 roomVersion = "2.8.5"
-uiTextGoogleFonts = "1.13.0"
-foundationLayout = "1.13.0"
+uiTextGoogleFonts = "1.13.1"
+foundationLayout = "1.13.1"
 
 [libraries]
 # AndroidX - Activity
@@ -113,12 +113,12 @@ androidx-compose-foundation-layout = { group = "androidx.compose.foundation", na
 [plugins]
 # Android
 android-application = { id = "com.android.application", version.ref = "androidApplication" }
-android-kotlin = { id = "org.jetbrains.kotlin.android", version.ref = "androidKotlin" }
+android-kotlin = { id = "org.jetbrains.kotlin.android", version.ref = "kotlin" }
 
 # Kotlin
-compose-compiler = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "androidKotlin" } # Shares version with androidKotlin
+compose-compiler = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" } # Shares version with androidKotlin
 ksp = { id = "com.google.devtools.ksp", version.ref = "kspVersion" } # Kotlin Symbol Processing
-kotlin-serializable = { id = "org.jetbrains.kotlin.plugin.serialization", version.ref = "androidKotlin" } # Shares version with androidKotlin
+kotlin-serializable = { id = "org.jetbrains.kotlin.plugin.serialization", version.ref = "kotlin" } # Shares version with androidKotlin
 
 # Hilt
 hilt = { id = "com.google.dagger.hilt.android", version.ref = "hiltVersion" }
