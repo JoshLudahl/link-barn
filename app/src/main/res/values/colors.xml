@@ -8,9 +8,7 @@
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
 
-    <color name="icon_color_dark">#39352C</color>
-    <color name="icon_color_light">#f0efed</color>
-
-
-
+    <!-- Launcher icon: the app's warm gold background with the dark barn mark. -->
+    <color name="icon_background">#FFC38B1A</color>
+    <color name="icon_color_dark">#FF39352C</color>
 </resources>

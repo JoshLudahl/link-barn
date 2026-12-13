@@ -29,8 +29,8 @@ configure<ApplicationExtension> {
         minSdk = 32
 
         targetSdk = 37
-        versionCode = 38
-        versionName = "2026.11.12"
+        versionCode = 39
+        versionName = "2026.12.13"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         vectorDrawables {
