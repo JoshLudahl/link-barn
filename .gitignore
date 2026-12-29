@@ -17,3 +17,4 @@ local.properties
 *.jks
 *.aab
 /app/release/
+/app/release/
